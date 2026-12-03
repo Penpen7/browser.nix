@@ -1,31 +1,31 @@
 {
   "brave": {
-    "version": "1.100.59",
+    "version": "1.100.62",
     "src": {
       "aarch64-darwin": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.59/Brave-Browser-arm64.dmg",
-        "hash": "sha256-l2547BfuW8XnWKy3p+zo+9Nq4BNM/U5SOy9BG0/O/AI="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/Brave-Browser-arm64.dmg",
+        "hash": "sha256-tJrsGwYaOGxXRJuMACcc+Iwyx/d/n7u1CPK2QnSNExY="
       },
       "x86_64-darwin": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.59/Brave-Browser-x64.dmg",
-        "hash": "sha256-cXzPi3qswx2UDFelnjnqaVvia2Zo9kRGF32+k49FfyA="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/Brave-Browser-x64.dmg",
+        "hash": "sha256-XYREq0CTVI8GSe41W6C9LTlmktb0uYu2uk1jY03xP9w="
       },
       "aarch64-linux": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.59/brave-browser_1.100.59_arm64.deb",
-        "hash": "sha256-2nu0cIP1PU0aMgg7+qCjSmjrLgvWGCz9YeGM/Ix7T4Q="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/brave-browser_1.100.62_arm64.deb",
+        "hash": "sha256-yTrQZH8/veRhoPwigedMco/2Qi/O8LVN+1eA3ZEtw6Y="
       },
       "x86_64-linux": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.59/brave-browser_1.100.59_amd64.deb",
-        "hash": "sha256-7/KSV8VpdKeddKqMFo1QYlV9o2wMgsjCQS3nD9yxeGE="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/brave-browser_1.100.62_amd64.deb",
+        "hash": "sha256-4nkzEZy96h7/5VsDF3u4OQmkFKl3YUS9LdSi6MoTcVU="
       }
     }
   },
   "google-chrome": {
     "darwin": {
-      "version": "158.0.8127.89",
+      "version": "158.0.8127.108",
       "src": {
-        "url": "https://dl.google.com/release2/chrome/azibtblwbcamdsfa2kbvcvetzm_158.0.8127.89/com-google-chrome_158.0.8127.89_all_n5yuhc5k5fadptx6qqoynms64i.crx3",
-        "hash": "sha256-TXZCgdsFETIgRDt9uV44SVJRN2F13+/roxaY2IwMvr4="
+        "url": "https://dl.google.com/release2/chrome/igmw76ukwsdm4va46nnxgarntq_158.0.8127.108/com-google-chrome_158.0.8127.108_all_adkex3xn6ii2t45mxwapglz4vdbq.crx3",
+        "hash": "sha256-/OFqbvnsV9Mo1JerELdgmjiNiuJD6+LBg8SpMAZ70Is="
       }
     },
     "linux": {
