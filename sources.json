@@ -22,10 +22,10 @@
   },
   "google-chrome": {
     "darwin": {
-      "version": "158.0.8127.109",
+      "version": "159.0.8154.59",
       "src": {
-        "url": "https://dl.google.com/release2/chrome/jjk2udsnlecmmbbwmpwe5rypbe_158.0.8127.109/com-google-chrome_158.0.8127.109_all_acdil3m3fh7vy3ixw5igcovrwqoa.crx3",
-        "hash": "sha256-MmwNWIKqI64SFL4OhcArOdt0NVrriWQq0DwPaf/Onfg="
+        "url": "https://dl.google.com/release2/chrome/ac2fmawqkmkq3erd7qglgxmf642q_159.0.8154.59/com-google-chrome_159.0.8154.59_all_ac2vd4yyo5e5vdqeafuzf7fik32q.crx3",
+        "hash": "sha256-bWOLs5vjCoH1OIOCUgNc6umTW6wB0ts/P8RyB/EWREg="
       }
     },
     "linux": {
