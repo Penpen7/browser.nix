@@ -22,17 +22,17 @@
   },
   "google-chrome": {
     "darwin": {
-      "version": "159.0.8154.59",
+      "version": "159.0.8154.108",
       "src": {
-        "url": "https://dl.google.com/release2/chrome/ac2fmawqkmkq3erd7qglgxmf642q_159.0.8154.59/com-google-chrome_159.0.8154.59_all_ac2vd4yyo5e5vdqeafuzf7fik32q.crx3",
-        "hash": "sha256-bWOLs5vjCoH1OIOCUgNc6umTW6wB0ts/P8RyB/EWREg="
+        "url": "https://dl.google.com/release2/chrome/ad6sx3nrwqop4arw3v73cxukomeq_159.0.8154.108/com-google-chrome_159.0.8154.108_all_acerav2j2ixk4stz32ziscruinda.crx3",
+        "hash": "sha256-UwA1w4jmuKCoCt3zFrFhTmuKkOgD5zqzBvl5BeU6aYg="
       }
     },
     "linux": {
-      "version": "159.0.8154.107",
+      "version": "159.0.8154.112",
       "src": {
-        "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.107-1_amd64.deb",
-        "hash": "sha256-66DMhZz1pBUW/HTK/8/aVjDaOkTLiXQlAP0XJCRoX7I="
+        "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.112-1_amd64.deb",
+        "hash": "sha256-QRRc0de0Wh5hOMtd1Xrzzq3VAGk8ARY4yb78i+jO3oQ="
       }
     }
   }
