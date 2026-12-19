@@ -1,22 +1,22 @@
 {
   "brave": {
-    "version": "1.101.66",
+    "version": "1.101.67",
     "src": {
       "aarch64-darwin": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.66/Brave-Browser-arm64.dmg",
-        "hash": "sha256-BdEafp+ayo4tx4iQHcLMPqm5yfqJHKPPw5Q3j2Un52I="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/Brave-Browser-arm64.dmg",
+        "hash": "sha256-LoL9vJ/+9vydXMR9w7fpjde3rZvnGxWoV1pfFuzKwbk="
       },
       "x86_64-darwin": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.66/Brave-Browser-x64.dmg",
-        "hash": "sha256-DbUqf9YziA2Akj6Ovgygz207qouju/MJu9OQL1LbViY="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/Brave-Browser-x64.dmg",
+        "hash": "sha256-9jrlzqoQ0lQmHHAi7LcEbNAA6Nyzfk9dMuM7VWarV5E="
       },
       "aarch64-linux": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.66/brave-browser_1.101.66_arm64.deb",
-        "hash": "sha256-GYKxjdxUEGyQVqsI1IR0H5NSU0+9kWcqg59qv0j78KA="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-browser_1.101.67_arm64.deb",
+        "hash": "sha256-lPCipQbZWgPXERcQofaCxOCc5ji7YlhYaOmOfsBARrI="
       },
       "x86_64-linux": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.66/brave-browser_1.101.66_amd64.deb",
-        "hash": "sha256-Owxqzrcw9tyTRaWybRP7aHWdxofKQt2jr1L+J/dnWwQ="
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-browser_1.101.67_amd64.deb",
+        "hash": "sha256-LAZfkaFH3Srt2jjkXinUhaEbvx9Q9B5kQHtPQHVJajY="
       }
     }
   },
